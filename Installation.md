@@ -7,7 +7,7 @@ This will help you with installing and setting up ReBlock on Windows and macOS.
 3. Open the folder, then open the "`main1`" folder. Now select the "`index.bat`" file.
 4. Enjoy!
 
-### Optional Steps
+### Optional Steps (Windows)
 1. Right click the "`index.bat`" file in the root of the "`main1`" folder. Click "`Send to...`" and select "`Desktop (create shortcut)`".
 2. Now go to the desktop. A clone of ReBlock's main menu will be there.
 3. Right click the "`index.bat - Shortcut`" shortcut. Select "`Rename`" and rename it to "`ReBlock`".
