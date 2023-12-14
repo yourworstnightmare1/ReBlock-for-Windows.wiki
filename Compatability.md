@@ -10,6 +10,9 @@ Windows support goes from **Windows Vista** to **Windows 11**.
 | Windows 10 | Working | Works perfectly. | v1.0b |
 | Windows 11 | Working | Works perfectly. | v1.0b |
 
+### Windows Emulation
+While this is probably unnecessary, ReBlock is also supported on applications like Wine. 
+
 ## macOS
 macOS support goes from **macOS 12 (Monterey)** to **macOS 14 (Sonoma)**.
 
