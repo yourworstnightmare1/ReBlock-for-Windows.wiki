@@ -12,13 +12,3 @@ Windows support goes from **Windows Vista** to **Windows 11**.
 
 ### Windows Emulation
 While this is probably unnecessary, ReBlock is also supported on applications like Wine. 
-
-## macOS
-macOS support goes from **macOS 12 (Monterey)** to **macOS 14 (Sonoma)**.
-
-| OS | Status | Comments | Last Supported Version |
-| --- | --- | --- | --- |
-| macOS 12 (Monterey) | Partially Working | Unknown if new Shortcut variables can run on older Mac versions. | v1.0 |
-| macOS 13 (Ventura) | Working | Works perfectly. Ventura is the OS ReBlock is being developed on. | v1.0 |
-| macOS 14 (Sonoma) | Unknown | Unreleased | v1.0 |
-
