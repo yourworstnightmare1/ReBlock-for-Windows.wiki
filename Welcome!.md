@@ -1,6 +1,6 @@
 # Welcome to the ReBlock wiki!
 
-This wiki has been designed for both macOS and Windows. Everything you need is here. 
+From error codes to open-source licenses, info you need about the Windows version of ReBlock is here.
 ***
 
 Please click one of the pages to continue ---------------------------------------->
